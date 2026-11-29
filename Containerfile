@@ -27,7 +27,7 @@ COPY --from=sops /usr/local/bin/sops /system_files/shared/usr/bin/sops
 ###############
 # Build Stage #
 ###############
-FROM quay.io/fedora-ostree-desktops/silverblue:45@sha256:74deb3a6b6a4a11cfdc71998abdeff782311ca1c5762b03f91666679740c8029
+FROM quay.io/fedora-ostree-desktops/silverblue:45@sha256:f6a76ebc45e8955d7f4a062efca046aaae99d79b114719dcdc73192d49cdaaa6
 
 # Re-declare ARGs for this stage (Docker requires ARG re-declaration per stage)
 ARG BASE_IMAGE_NAME
