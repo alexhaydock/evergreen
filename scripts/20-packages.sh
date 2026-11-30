@@ -37,6 +37,7 @@ FEDORA_PACKAGES=(
     fakeroot
     fastfetch
     fedora-packager # Fedora RPM packaging tools: https://docs.fedoraproject.org/en-US/package-maintainers/Installing_Packager_Tools/
+    fedora-packager-kerberos # Provides `fkinit` for signing in to Fedora for fedpkg usage
     go
     go-vendor-tools+all # Fedora packaging helper for Golang: https://gitlab.com/fedora/sigs/go/go2rpm/-/tree/f9ec6df89c0e39bad6b0c4b27d7d5284dd80c900#bundled-vendored-dependencies
     go2rpm+vendor # Fedora packaging helper for Golang: https://gitlab.com/fedora/sigs/go/go2rpm/-/tree/f9ec6df89c0e39bad6b0c4b27d7d5284dd80c900#bundled-vendored-dependencies
