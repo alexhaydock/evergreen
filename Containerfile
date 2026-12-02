@@ -12,8 +12,8 @@ ARG UBLUE_IMAGE_TAG="stable"
 # Import Stage #
 ################
 FROM ghcr.io/getsops/sops:v3.13.3-alpine@sha256:ae501277bf742f1662e0f881f43dd8fd6798b489a8058e921dbf6cda597140ea as sops
-FROM docker.io/anchore/syft:latest as syft
-FROM docker.io/anchore/grype:latest as grype
+FROM docker.io/anchore/syft:latest@sha256:e97e20b6e6d1699c60296b66ab337941724f9bd06ac279d893eda89601fc4b2a as syft
+FROM docker.io/anchore/grype:latest@sha256:661583704a253c0448ed63998b5ea2cd9d5a76ee71eedc4aed439b8ce3e93a1c as grype
 
 #################
 # Context Stage #
