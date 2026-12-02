@@ -12,6 +12,8 @@ ARG UBLUE_IMAGE_TAG="stable"
 # Import Stage #
 ################
 FROM ghcr.io/getsops/sops:v3.13.3-alpine@sha256:ae501277bf742f1662e0f881f43dd8fd6798b489a8058e921dbf6cda597140ea as sops
+FROM docker.io/anchore/syft:latest as syft
+FROM docker.io/anchore/grype:latest as grype
 
 #################
 # Context Stage #
@@ -21,8 +23,10 @@ FROM scratch AS ctx
 COPY scripts /scripts
 COPY rootfs /rootfs
 
-# Copy sops binary into container
+# Copy static binaries into container
 COPY --from=sops /usr/local/bin/sops /system_files/shared/usr/bin/sops
+COPY --from=syft /syft /system_files/shared/usr/bin/syft
+COPY --from=grype /grype /system_files/shared/usr/bin/grype
 
 ###############
 # Build Stage #
