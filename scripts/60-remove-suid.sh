@@ -24,7 +24,8 @@ set_caps_if_present() {
 }
 
 # Strip SUID/SGID bit from executables
-find /usr -type f -perm /6000 -print0 | while IFS= read -r -d '' binary; do
+# (Except for `qemu-bridge-helper` which is needed to set up VM bridges)
+find /usr -type f -perm /6000 ! -path '/usr/libexec/qemu-bridge-helper' -print0 | while IFS= read -r -d '' binary; do
     echo "Removing setuid/setgid bits from ${binary}"
     chmod ug-s "${binary}"
 done
