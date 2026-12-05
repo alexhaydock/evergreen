@@ -2,7 +2,7 @@
 Description=Arti Tor Proxy
 
 [Container]
-Image=ghcr.io/alexhaydock/arti-container:main@sha256:868b13e30e2fdc60eb4ba13b4fd4eace8384205f82ff3da82e42f3e3a124ddbc
+Image=ghcr.io/alexhaydock/arti-container:main@sha256:3c0ce4ab803944bd970193a71ff34afae1926a33a868ee38b96d4c89d2cde310
 PublishPort=127.0.0.1:9150:9150
 AutoUpdate=registry
 
