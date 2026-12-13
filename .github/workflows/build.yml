@@ -74,7 +74,7 @@ jobs:
         shell: bash
         run: |
           sudo apt-get update
-          sudo apt-get install -y jq
+          sudo apt-get install -y yq
 
       - name: Restore DNF cache
         id: dnf-cache-restore
