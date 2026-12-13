@@ -35,24 +35,11 @@
     },
     {
       "description": "Keep the shared projectbluefin actions channel fresh",
-      "matchPackageNames": ["projectbluefin/actions"],
+      "matchPackageNames": ["alexhaydock/bluefin-actions"],
       "matchUpdateTypes": ["digest", "pinDigest", "pin", "patch", "minor"],
       "automerge": true,
       "automergeType": "pr",
       "automergeStrategy": "squash"
-    },
-    {
-      "description": "Keep first-party OCI context images fresh immediately",
-      "matchDepNames": ["ghcr.io/projectbluefin/common", "ghcr.io/ublue-os/brew"],
-      "matchUpdateTypes": ["digest", "pinDigest", "pin"],
-      "automerge": true,
-      "schedule": ["at any time"]
-    },
-    {
-      "description": "Do not automatically cross Fedora major releases",
-      "matchDepNames": ["quay.io/fedora-ostree-desktops/silverblue"],
-      "matchUpdateTypes": ["major"],
-      "enabled": false
     }
   ]
 }
