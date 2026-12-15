@@ -60,3 +60,6 @@ Branch=stable
 
 [Flatpak Preinstall org.gnome.font-viewer]
 Branch=stable
+
+[Flatpak Preinstall org.gnome.seahorse.Application]
+Branch=stable
