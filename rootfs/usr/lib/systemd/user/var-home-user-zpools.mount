@@ -2,9 +2,10 @@
 Description=SSHFS Media Mount
 # Wait for network to be fully up before trying to mount
 # See: https://systemd.io/NETWORK_ONLINE/
-After=network-online.target ssh-tpm-agent.socket
+After=network-online.target gcr-ssh-agent.socket
 Wants=network-online.target
-Requires=ssh-tpm-agent.socket
+Requires=gcr-ssh-agent.socket
+PartOf=graphical-session.target
 
 [Mount]
 What=media.infected.systems:/zpools
@@ -14,4 +15,4 @@ Options=_netdev,reconnect,ServerAliveInterval=5,ServerAliveCountMax=3,idmap=user
 TimeoutSec=60
 
 [Install]
-WantedBy=default.target
+WantedBy=graphical-session.target
