@@ -31,7 +31,7 @@ COPY --from=grype /grype /system_files/shared/usr/bin/grype
 ###############
 # Build Stage #
 ###############
-FROM quay.io/fedora-ostree-desktops/silverblue:45@sha256:3180df28523d51b9bf29c1faa71b0a66ccf725562afa4737c4def7be3fec3c91
+FROM quay.io/fedora-ostree-desktops/silverblue:45@sha256:d0270f5578553e8ee321cd5cad477aa7d98f5b201347ce43f8dd6cf9f4552498
 
 # Re-declare ARGs for this stage (Docker requires ARG re-declaration per stage)
 ARG BASE_IMAGE_NAME
