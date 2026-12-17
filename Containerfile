@@ -13,7 +13,7 @@ ARG UBLUE_IMAGE_TAG="stable"
 ################
 FROM ghcr.io/getsops/sops:v3.13.3-alpine@sha256:ae501277bf742f1662e0f881f43dd8fd6798b489a8058e921dbf6cda597140ea as sops
 FROM docker.io/anchore/syft:latest@sha256:1be4f32a53fdf0e20751603b88a26853044648089a017cc5cad7f5778a9fda03 as syft
-FROM docker.io/anchore/grype:latest@sha256:661583704a253c0448ed63998b5ea2cd9d5a76ee71eedc4aed439b8ce3e93a1c as grype
+FROM docker.io/anchore/grype:latest@sha256:4a04a5aa499cf7b31034a7a64adc098d642ab35b76535db878503dfacf8e9a77 as grype
 
 #################
 # Context Stage #
