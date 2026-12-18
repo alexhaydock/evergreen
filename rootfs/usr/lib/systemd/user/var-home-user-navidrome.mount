@@ -11,7 +11,7 @@ PartOf=graphical-session.target
 What=music.infected.systems:/zroot/navidrome-music
 Where=/var/home/user/navidrome
 Type=fuse.sshfs
-Options=_netdev,reconnect,ServerAliveInterval=5,ServerAliveCountMax=3,idmap=user,IdentityFile=/var/home/user/.ssh/id_ed25519_Primary
+Options=_netdev,reconnect,port=38000,ServerAliveInterval=5,ServerAliveCountMax=3,idmap=user,IdentityFile=/var/home/user/.ssh/id_ed25519_Primary
 TimeoutSec=60
 
 [Install]
