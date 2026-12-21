@@ -2,7 +2,7 @@ export IMAGE_NAME := env("IMAGE_NAME", "evergreen")
 export DEFAULT_TAG := env("DEFAULT_TAG", "stable")
 export PODMAN := env("PODMAN", "podman")
 export REPO_ORG := env("GITHUB_REPOSITORY_OWNER", "alexhaydock")
-export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest@sha256:d4898a27ad6376f2fb813b3600c16813f5765388edbc73e809eb4a61b031932d")
+export bib_image := env("BIB_IMAGE", "quay.io/centos-bootc/bootc-image-builder:latest@sha256:8561f78ba36b2e91730aa26816a6a8d7c7fd4e8594cfaa994c48dfc1080d8788")
 
 alias build-vm := build-qcow2
 alias rebuild-vm := rebuild-qcow2
