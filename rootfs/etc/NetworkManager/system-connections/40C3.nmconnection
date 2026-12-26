@@ -15,8 +15,8 @@ key-mgmt=wpa-eap
 altsubject-matches=DNS:radius.c3noc.net
 ca-cert=/etc/ssl/certs/ca-certificates.crt
 eap=ttls;
-identity=40C3
-password=40C3
+identity=v6only
+password=v6only
 phase2-auth=pap
 
 [ipv4]
